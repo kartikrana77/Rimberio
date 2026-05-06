@@ -1,11 +1,15 @@
 import React from 'react'
 import HeroSection from './components/HeroSection'
+import Navbar from './components/Navbar'
+import Dishes from './components/Dishes'
 
 const App = () => {
   return (
-    <div>
+    <main className='overflow-y-hidden text-neutral-200 antialiased'>
       <HeroSection />
-    </div>
+      <Navbar />
+      <Dishes />
+    </main>
   )
 }
 
