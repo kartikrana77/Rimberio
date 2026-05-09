@@ -33,7 +33,7 @@ const Navbar = () => {
               <a
                 key={index}
                 href={`#${link.targetId}`}
-                className={`text-sm ${index !== 0 ? "border-l-2 border-neutral-300/2 pl-2" : ""} hover:opacity-50`}
+                className={`text-sm ${index !== 0 ? "border-l-2 border-neutral-300/2 pl-2" : ""} hover:opacity-150 hover:text-amber-400 `}
                 onClick={(e) => handleScroll(e, link.targetId)}
               >
                 {link.text}
@@ -53,7 +53,7 @@ const Navbar = () => {
               <a
                 key={index}
                 href={`#${link.targetId}`}
-                className="block p-4 uppercase tracking-tighter"
+                className="block p-4 uppercase tracking-tighter hover:text-amber-400 "
                 onClick={(e) => handleScroll(e, link.targetId)}
               >
                 {link.text}

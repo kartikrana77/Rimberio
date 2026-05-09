@@ -126,13 +126,13 @@ export const CONTACT = [
 
 export const SOCIAL_MEDIA_LINKS = [
   {
-    href: "https://x.com/",
-    icon: <FaFacebook fontSize={30} className="hover:opacity-80" />,
+    href: "https://facebook.com/",
+    icon: <FaFacebook fontSize={30} className="hover:text-blue-500" />,
   },
 
   {
-    href: "https://x.com/",
-    icon: <FaInstagram fontSize={30} className="hover:opacity-80" />,
+    href: "https://instagram.com/",
+    icon: <FaInstagram fontSize={30} className="hover:text-pink-500" />,
   },
   {
     href: "https://x.com/",

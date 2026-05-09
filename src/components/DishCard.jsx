@@ -6,7 +6,7 @@ const DishCard = ({project}) => {
     whileHover={{
           rotateX: 25,
           rotateY: 10,
-          boxShadow: "0px 20px 50px rgba(247, 55, 24,0.7)",
+          boxShadow: "0px 20px 50px rgba(247, 55, 24,0.6)",
           y: -15,
         }}
         whileTap={{
