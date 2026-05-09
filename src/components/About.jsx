@@ -38,7 +38,7 @@ const About = () => {
               opacity: 0,
             }}
             whileInView={{ opacity: 1}}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
           className="m-8 text-2xl leading-relaxed tracking-tight lg:max-w-xl">
             {ABOUT.content}
           </motion.p>
