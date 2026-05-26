@@ -36,7 +36,7 @@ const HeroSection = () => {
           poster={hero}
         ></video>
       </div>
-      <div className=" absolute inset-0 -z-10 bg-liner-to-b from-transparent from-70% to-black"></div>
+      <div className=" absolute inset-0 -z-10 bg-linear-to-b from-transparent from-70% to-black"></div>
       <motion.div
         initial={{
           opacity: 0,

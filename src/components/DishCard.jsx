@@ -25,8 +25,7 @@ const DishCard = ({project}) => {
         animate={{
           rotate: [0, 10, 0],
         }}
-    className="group relative  bg-black shadow-[0px_1px_4px_0px_rgba
-      (255,255,255,0.1)_inset,0px_-1px_2px_0px_rgba(255,255,255,0.1)_inset">
+    className="group relative  bg-black shadow-[0px_1px_4px_rgba(255,255,255,0.1)_inset,0px_-1px_2px_rgba(255,255,255,0.1)_inset]">
         <img src={project.image}
         alt={project.title}
         className="rounded-3xl p-2"/>
