@@ -1,5 +1,5 @@
 import { CUSINES } from "../constants";
-import { motion } from "motion/react";
+import { motion } from "framer-motion";
 
 const Expertise = () => {
   return (

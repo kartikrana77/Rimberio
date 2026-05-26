@@ -1,6 +1,6 @@
 import about from "../assets/about.jpeg";
 import { ABOUT } from "../constants";
-import { motion } from "motion/react";
+import { motion } from "framer-motion";
 
 const About = () => {
   return (

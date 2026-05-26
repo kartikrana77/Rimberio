@@ -1,7 +1,7 @@
 import video from "../assets/hero.mp4";
 import remberio from "../assets/Rimberio.png";
 import hero from "../assets/hero.jpeg";
-import { easeInOut, motion } from "motion/react";
+import { easeInOut, motion } from "framer-motion";
 import { useState } from "react";
 
 const HeroSection = () => {

@@ -1,4 +1,4 @@
-import { easeInOut, motion } from "motion/react"
+import { easeInOut, motion } from "framer-motion"
 
 const DishCard = ({project}) => {
   return (
