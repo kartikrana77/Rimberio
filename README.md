@@ -126,7 +126,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/remberio.git
+git clone https://github.com/kartikrana77/remberio.git
 ```
 
 Move into the project directory:
